@@ -1,0 +1,31 @@
+reddit:
+  enabled: True
+  info: False
+  image: True
+  video: True
+instagram:
+  enabled: True
+  info: True
+  image: True
+  thumbnail: False
+  video: True
+youtube:
+  enabled: True
+  info: True
+  thumbnail: True
+  invidious: True
+invidious:
+  enabled: True
+  info: True
+  thumbnail: True
+tiktok:
+  enabled: True
+  video: True
+bluesky:
+  enabled: True
+  info: True
+  image: True
+  video: True
+  thumbnail: True
+respond_to_notice: False
+

@@ -1,0 +1,14 @@
+maubot: 0.1.0
+id: me.sarah.SocialMediaDownloadNext
+version: 1.5.0
+license: MIT
+modules:
+  - handler_strategy
+  - handlers
+  - main
+main_class: main/SocialMediaDownloadPlugin
+database: false
+config: true
+extra_files:
+ - base-config.yaml
+
